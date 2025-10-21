@@ -1,0 +1,186 @@
+/* -------------------- */
+/*   STYLE GÉNÉRAL      */
+/* -------------------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+section {
+  padding: 60px 0;
+}
+
+/* -------------------- */
+/*   NAVBAR             */
+/* -------------------- */
+.navbar {
+  background-color: #ffc107; /* Jaune doré */
+}
+
+.navbar-brand img {
+  border-radius: 10px;
+}
+
+.nav-link {
+  color: #000 !important;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #fff !important;
+}
+
+/* -------------------- */
+/*   SECTION ACCUEIL    */
+/* -------------------- */
+.hero {
+  background-color: #f8f9fa;
+  padding: 50px 0;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #000;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.hero a.btn {
+  background-color: #ffc107;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.hero a.btn:hover {
+  background-color: #e0a800;
+  transform: scale(1.05);
+}
+
+/* -------------------- */
+/*   SECTION MENU       */
+/* -------------------- */
+#container {
+  padding: 60px 20px;
+}
+
+#container h2 {
+  color: #0d6efd;
+  font-weight: bold;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+.card img {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-body h1 {
+  font-size: 1.3rem;
+  color: #0d6efd;
+}
+
+/* -------------------- */
+/*   À PROPOS DE NOUS   */
+/* -------------------- */
+.grid-container {
+  background-color: #fff;
+}
+
+.grid-container h4,
+.grid-container h5,
+.grid-container h6 {
+  color: #0d6efd;
+  margin-top: 15px;
+}
+
+.grid-container p {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* -------------------- */
+/*   FORMULAIRE CONTACT */
+/* -------------------- */
+#contact {
+  background-color: #f8f9fa;
+}
+
+#contact h2 {
+  color: #0d6efd;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+#contact .form-control {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  transition: all 0.3s ease;
+}
+
+#contact .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 6px rgba(13, 110, 253, 0.3);
+}
+
+#contact button {
+  background-color: #0d6efd;
+  border: none;
+  border-radius: 25px;
+  padding: 20px 30px;
+  transition: 0.3s;
+}
+
+#contact button:hover {
+  background-color: #084298;
+  transform: scale(1.05);
+}
+
+/* -------------------- */
+/*   PIED DE PAGE       */
+/* -------------------- */
+footer {
+  background-color: #212529;
+  color: white;
+}
+
+footer p {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+footer .d-flex img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+footer .d-flex img:hover {
+  transform: scale(1.2);
+}
+
